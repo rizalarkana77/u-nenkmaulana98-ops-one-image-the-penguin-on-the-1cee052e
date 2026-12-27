@@ -2,7 +2,7 @@
 
 ![make.fun badge](https://make.fun/badge/u-nenkmaulana98-ops-one-image-the-penguin-on-the-1cee052e.svg) ![rank](https://make.fun/badge/u-nenkmaulana98-ops-one-image-the-penguin-on-the-1cee052e/rizalarkana77/u-nenkmaulana98-ops-one-image-the-penguin-on-the-1cee052e/rank.svg) ![reward](https://make.fun/badge/u-nenkmaulana98-ops-one-image-the-penguin-on-the-1cee052e/rizalarkana77/u-nenkmaulana98-ops-one-image-the-penguin-on-the-1cee052e/reward.svg)
 
-Bounty: https://make.fun/bounty/u-nenkmaulana98-ops-one-image-the-penguin-on-the-1cee052e
+Bounty: [One Image: The Penguin on the Night Shift at the Tiny Lighthouse](https://make.fun/bounty/u-nenkmaulana98-ops-one-image-the-penguin-on-the-1cee052e)
 
 ## The image
 
